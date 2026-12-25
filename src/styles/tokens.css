@@ -1,0 +1,94 @@
+:root {
+  /* Studio Dark Theme Tokens */
+  --bg-app: #0B1120;
+  --bg-panel: #151F32;
+  --bg-card: #1E293B;
+  --bg-card-hover: #263349;
+  --border-color: #293548;
+  --border-strong: #3B4B66;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  --accent: #38BDF8;
+  --accent-hover: #0EA5E9;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --danger: #EF4444;
+  --danger-soft: rgba(239, 68, 68, 0.16);
+  --success: #22C55E;
+  --success-soft: rgba(34, 197, 94, 0.16);
+  --warning: #F59E0B;
+  --warning-soft: rgba(245, 158, 11, 0.16);
+
+  /* Board Overlay Tokens */
+  --sq-selected: rgba(56, 189, 248, 0.55);
+  --sq-last-move: rgba(245, 246, 130, 0.52);
+  --sq-legal-dot: rgba(15, 23, 42, 0.28);
+  --sq-user-highlight: rgba(244, 63, 94, 0.55);
+  --sq-check: radial-gradient(
+    circle,
+    rgba(239, 68, 68, 0.95) 0%,
+    rgba(239, 68, 68, 0.45) 58%,
+    transparent 100%
+  );
+  --arrow-hint: rgba(56, 189, 248, 0.78);
+  --arrow-user: rgba(245, 158, 11, 0.80);
+
+  /* Default Board Palette: Tournament Green */
+  --sq-light: #EEEED2;
+  --sq-dark: #769656;
+  --coord-on-light: #5F7C42;
+  --coord-on-dark: #EEEED2;
+
+  /* Offline System Font Stack */
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-board: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(148, 163, 184, 0.14);
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.28);
+  --shadow-drag: 0 14px 28px rgba(0, 0, 0, 0.55);
+
+  /* Layout Dimensions */
+  --left-rail-w: 252px;
+  --right-rail-w: 332px;
+  --eval-bar-w: 26px;
+
+  /* Z-index Scale */
+  --z-board-base: 1;
+  --z-board-highlight: 2;
+  --z-board-coord: 3;
+  --z-board-piece: 4;
+  --z-board-hint: 5;
+  --z-board-svg: 6;
+  --z-board-anim: 7;
+  --z-promotion: 30;
+  --z-drag: 40;
+  --z-modal: 80;
+  --z-toast: 100;
+}
+
+[data-board-theme='green'] {
+  --sq-light: #EEEED2;
+  --sq-dark: #769656;
+  --coord-on-light: #5B763F;
+  --coord-on-dark: #EEEED2;
+}
+
+[data-board-theme='walnut'] {
+  --sq-light: #F0D9B5;
+  --sq-dark: #B58863;
+  --coord-on-light: #8A6242;
+  --coord-on-dark: #F0D9B5;
+}
+
+[data-board-theme='slate'] {
+  --sq-light: #CBD5E1;
+  --sq-dark: #475569;
+  --coord-on-light: #334155;
+  --coord-on-dark: #E2E8F0;
+}
